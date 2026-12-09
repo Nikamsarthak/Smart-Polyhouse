@@ -1,0 +1,165 @@
+
+body {
+    color: rgb(236, 232, 232);
+    margin: 0 ;
+    font-family: Arial, sans-serif;
+    align-items: center;
+
+    background-image: url("back.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+/* Navigation bar */
+
+/* Top black bar */
+.topbar {
+    width: 100%;
+    min-height: 70px;
+    background-color: black;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+.heading{
+    font-family: 'Times New Roman', Times, serif;
+}
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.logo span {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Login button */
+.login-btn {
+    background-color: #2e8b32;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.login-btn:hover {
+    background-color: orange;
+}
+
+/* Navigation below top bar */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.nav-links a:hover {
+    color: orange;
+}
+
+/* Logo section - Left corner */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+.logo span {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+/* Navigation links - Right corner */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 20px;
+}
+/* Hover effect */
+.nav-links a:hover {
+    color: orange;
+}
+/* Main heading */
+.heading {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+/* Container */
+.container {
+    text-align: center;
+    padding-top: 50px;
+}
+/* Animation */
+
+/* Initially invisible */
+.title {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(60px);
+    animation: slideUp 1s ease-out forwards;
+    color: #2e8b32;
+}
+
+/* Animation delays */
+.title1 {
+    animation-delay: 1.0s;
+}
+
+.title2 {
+    animation-delay: 1.5s;
+}
+
+.title3 {
+    animation-delay: 2.0s;
+}
+
+.title4 {
+    animation-delay: 2.5s;
+}
+
+/* Bottom to top animation */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
