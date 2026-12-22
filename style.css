@@ -1,7 +1,7 @@
 
-/* ==============================
+/* =====================================
    GENERAL SETTINGS
-============================== */
+===================================== */
 
 * {
     margin: 0;
@@ -29,111 +29,164 @@ a {
 }
 
 
-/* ==============================
-   NAVIGATION BAR
-============================== */
+/* =====================================
+   TOP HEADER
+===================================== */
 
-header {
+.topbar {
     width: 100%;
-    min-height: 75px;
+    min-height: 85px;
     background: #111;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 12px 5%;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+    gap: 20px;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
 }
 
 .logo img {
-    width: 45px;
-    height: 45px;
+    width: 50px;
+    height: 50px;
     object-fit: contain;
 }
 
-.logo h2 {
-    color: white;
-    font-size: 21px;
+.logo-text span {
+    color: #fff;
+    font-size: 23px;
+    font-weight: bold;
 }
 
-nav {
+.heading {
+    color: #aaa;
+    font-size: 12px;
+    margin-top: 5px;
+    font-weight: normal;
+}
+
+.account-area {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 12px;
+    flex-wrap: wrap;
 }
 
-nav a {
+#userEmail {
+    color: white;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+#logoutButton {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    background: #16865b;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#logoutButton:hover {
+    background: #20a875;
+}
+
+.login-btn {
+    display: inline-block;
+    background: #2e9d45;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.login-btn:hover {
+    background: #237a35;
+}
+
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.nav-links {
+    width: 100%;
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 16px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links a {
     color: white;
     font-size: 15px;
     transition: 0.3s;
 }
 
-nav a:hover {
+.nav-links a:hover {
     color: #72df72;
 }
 
-.login-btn {
-    background: #2e9d45;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 5px;
-}
 
-.login-btn:hover {
-    background: #237a35;
-    color: white;
-}
-
-
-/* ==============================
+/* =====================================
    HOME SECTION
-============================== */
+===================================== */
 
-.home {
-    min-height: 90vh;
+.container {
+    min-height: 85vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 50px 20px;
-}
-
-.home-content {
-    max-width: 850px;
     color: white;
 }
 
-.home-content h1 {
-    font-size: clamp(30px, 5vw, 55px);
-    margin-bottom: 20px;
-    animation: slideUp 1.5s ease forwards;
+.title {
+    opacity: 0;
+    animation: slideUp 1.2s ease forwards;
 }
 
-.home-content h2 {
+.title1 {
+    font-size: clamp(35px, 6vw, 65px);
+    margin-bottom: 20px;
+    animation-delay: 0.2s;
+}
+
+.title2 {
     font-size: clamp(22px, 3vw, 35px);
     margin-bottom: 15px;
+    animation-delay: 0.5s;
 }
 
-.home-content p {
-    font-size: 18px;
+.title3 {
+    font-size: 19px;
     margin-bottom: 30px;
+    animation-delay: 0.8s;
 }
 
 .explore-btn {
     display: inline-block;
     background: #2e9d45;
     color: white;
-    padding: 13px 28px;
+    padding: 14px 28px;
     border-radius: 5px;
     font-size: 16px;
     transition: 0.3s;
+    animation: slideUp 1.2s ease forwards;
+    animation-delay: 1s;
+    opacity: 0;
 }
 
 .explore-btn:hover {
@@ -154,47 +207,93 @@ nav a:hover {
 }
 
 
-/* ==============================
-   COMMON SECTION SETTINGS
-============================== */
-
-section {
-    padding: 75px 6%;
-}
-
-section h2 {
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 30px;
-}
-
-
-/* ==============================
+/* =====================================
    ABOUT SECTION
-============================== */
+===================================== */
 
 .about {
-    background: rgba(255, 255, 255, 0.95);
+    width: 100%;
+    background: rgba(255, 255, 255, 0.96);
+    padding: 80px 7%;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.about-content h1 {
+    color: #25833b;
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.about-content h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: #2e9d45;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+}
+
+.about-btn:hover {
+    background: #237a35;
+}
+
+
+/* =====================================
+   FEATURES SECTION
+===================================== */
+
+.features {
+    width: 100%;
+    padding: 75px 6%;
+    background: rgba(240, 248, 240, 0.97);
     text-align: center;
 }
 
-.about p {
-    max-width: 900px;
-    margin: auto;
-    font-size: 17px;
-    line-height: 1.8;
+.section-title {
+    color: #25833b;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
 }
 
-
-/* ==============================
-   FEATURES SECTION
-============================== */
-
-.features {
-    background: rgba(240, 248, 240, 0.96);
+.section-subtitle {
+    color: #555;
+    font-size: 17px;
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 1.6;
 }
 
 .feature-container {
+    width: 100%;
     max-width: 1200px;
     margin: auto;
     display: grid;
@@ -204,50 +303,54 @@ section h2 {
 
 .feature-card {
     background: white;
-    padding: 25px 20px;
+    padding: 30px 20px;
     text-align: center;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
     transition: 0.3s;
 }
 
 .feature-card:hover {
     transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-.feature-card h3 {
-    color: #25833b;
+.feature-icon {
+    font-size: 38px;
     margin-bottom: 15px;
-    font-size: 20px;
+}
+
+.feature-card h2 {
+    color: #25833b;
+    font-size: 19px;
+    margin-bottom: 15px;
 }
 
 .feature-card p {
     font-size: 15px;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 
-/* ==============================
-   PRODUCTS & PACKAGES
-============================== */
+/* =====================================
+   PRODUCTS AND PACKAGES
+===================================== */
 
 .products {
     width: 100%;
+    padding: 80px 6%;
     background: rgba(255, 255, 255, 0.97);
     color: #222;
     text-align: center;
 }
 
-.products h2 {
-    color: #1d7131;
+.products .section-title {
+    color: #25833b;
     margin-bottom: 15px;
 }
 
-.products .section-description {
-    max-width: 750px;
-    margin: 0 auto 40px;
-    line-height: 1.7;
-    font-size: 16px;
+.products .section-subtitle {
+    margin-bottom: 45px;
 }
 
 .product-container {
@@ -266,9 +369,11 @@ section h2 {
     border-radius: 12px;
     padding: 25px 20px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+
     display: flex;
     flex-direction: column;
     align-items: center;
+
     transition: 0.3s ease;
     min-width: 0;
 }
@@ -286,9 +391,15 @@ section h2 {
     margin-bottom: 20px;
 }
 
-.product-card h3 {
+.product-card h2 {
     color: #25833b;
-    font-size: 22px;
+    font-size: 21px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 17px;
     margin-bottom: 15px;
 }
 
@@ -322,13 +433,21 @@ section h2 {
 }
 
 
-/* ==============================
+/* =====================================
    CONTACT SECTION
-============================== */
+===================================== */
 
 .contact {
-    background: rgba(240, 248, 240, 0.96);
+    width: 100%;
+    background: rgba(240, 248, 240, 0.97);
+    padding: 75px 20px;
     text-align: center;
+}
+
+.contact h1 {
+    color: #25833b;
+    font-size: 32px;
+    margin-bottom: 25px;
 }
 
 .contact p {
@@ -337,69 +456,36 @@ section h2 {
     margin-bottom: 10px;
 }
 
-
-/* ==============================
-   FOOTER
-============================== */
-
-footer {
-    background: #111;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    font-size: 14px;
-}
-
-
-/* ==============================
-   LOGIN PAGE
-============================== */
-
-.login-container {
-    width: 90%;
-    max-width: 420px;
-    margin: 80px auto;
-    padding: 35px 25px;
-    background: rgba(255, 255, 255, 0.95);
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
-    text-align: center;
-}
-
-.login-container h2 {
-    margin-bottom: 25px;
-    color: #25833b;
-}
-
-.login-container input {
-    width: 100%;
-    padding: 13px;
-    margin-bottom: 15px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-size: 15px;
-}
-
-.login-container button {
-    width: 100%;
-    padding: 13px;
+.contact-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
     background: #2e9d45;
     color: white;
-    border: none;
     border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-    margin-bottom: 12px;
 }
 
-.login-container button:hover {
+.contact-btn:hover {
     background: #237a35;
 }
 
 
-/* ==============================
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 14px;
+}
+
+
+/* =====================================
    TABLET RESPONSIVE
-============================== */
+===================================== */
 
 @media (max-width: 900px) {
 
@@ -411,19 +497,23 @@ footer {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    header {
-        padding: 12px 3%;
+    .about-container {
+        grid-template-columns: 1fr;
     }
 
-    nav {
-        gap: 15px;
+    .about-image img {
+        max-width: 450px;
+    }
+
+    .topbar {
+        padding: 12px 3%;
     }
 }
 
 
-/* ==============================
+/* =====================================
    MOBILE RESPONSIVE
-============================== */
+===================================== */
 
 @media (max-width: 600px) {
 
@@ -432,65 +522,108 @@ footer {
         background-position: center top;
     }
 
-    header {
+    .topbar {
         flex-direction: column;
-        gap: 12px;
-        padding: 12px 10px;
+        justify-content: center;
+        gap: 15px;
+        padding: 15px 12px;
     }
 
     .logo {
         justify-content: center;
     }
 
-    .logo h2 {
+    .logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .logo-text span {
         font-size: 19px;
     }
 
-    nav {
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px 18px;
+    .heading {
+        font-size: 11px;
     }
 
-    nav a {
+    .account-area {
+        justify-content: center;
+        margin-top: 5px;
+    }
+
+    #userEmail {
+        font-size: 12px;
+        max-width: 180px;
+    }
+
+    .nav-links {
+        position: relative;
+        gap: 12px 20px;
+        padding: 15px 10px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
         font-size: 14px;
     }
 
-    .login-btn {
-        padding: 8px 14px;
-    }
-
-    .home {
+    .container {
         min-height: 75vh;
         padding: 45px 18px;
     }
 
-    .home-content h1 {
-        font-size: 32px;
+    .title1 {
+        font-size: 34px;
     }
 
-    .home-content h2 {
+    .title2 {
         font-size: 23px;
     }
 
-    .home-content p {
+    .title3 {
         font-size: 15px;
-        line-height: 1.6;
     }
 
-    section {
+    .about {
+        padding: 50px 20px;
+    }
+
+    .about-content h1 {
+        font-size: 26px;
+    }
+
+    .about-content h2 {
+        font-size: 20px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+    .features {
         padding: 50px 18px;
     }
 
-    section h2 {
+    .section-title {
         font-size: 26px;
+    }
+
+    .section-subtitle {
+        font-size: 15px;
+        margin-bottom: 30px;
     }
 
     .feature-container {
         grid-template-columns: 1fr;
         gap: 18px;
+    }
+
+    .feature-card {
+        padding: 25px 18px;
+    }
+
+    .products {
+        padding: 50px 18px;
     }
 
     .product-container {
@@ -507,13 +640,15 @@ footer {
         height: 160px;
     }
 
-    .about p,
-    .contact p {
-        font-size: 15px;
+    .contact {
+        padding: 50px 18px;
     }
 
-    .login-container {
-        margin: 45px auto;
-        padding: 28px 20px;
+    .contact h1 {
+        font-size: 27px;
+    }
+
+    .contact p {
+        font-size: 15px;
     }
 }
