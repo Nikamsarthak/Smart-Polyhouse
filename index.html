@@ -1,16 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Smart Polyhouse</title>
-
     <link rel="icon" href="logo.png">
     <link rel="stylesheet" href="style.css">
-
     <style>
         /* Account section */
         .account-area {
@@ -19,13 +15,11 @@
             gap: 12px;
             flex-wrap: wrap;
         }
-
         #userEmail {
             color: white;
             font-size: 13px;
             overflow-wrap: anywhere;
         }
-
         #logoutButton {
             padding: 10px 18px;
             border: none;
@@ -35,17 +29,14 @@
             font-weight: bold;
             cursor: pointer;
         }
-
         #logoutButton:hover {
             background: #20a875;
         }
-
         @media (max-width: 600px) {
             .account-area {
                 justify-content: center;
                 margin-top: 10px;
             }
-
             #userEmail {
                 font-size: 12px;
                 max-width: 180px;
@@ -53,335 +44,191 @@
         }
     </style>
 </head>
-
 <body>
-
-    <!-- HEADER -->
     <header class="topbar">
-
         <div class="logo">
             <img src="logo.png" alt="Smart Polyhouse Logo">
-
             <div class="logo-text">
                 <span>Smart Polyhouse</span>
                 <h1 class="heading">Where Precision Meets Farming</h1>
             </div>
         </div>
-
-        <!-- Account area -->
         <div class="account-area">
-
             <a href="./login.html" class="login-btn" id="loginLink">
                 Sign Up / Login
             </a>
-
             <span id="userEmail" hidden></span>
-
             <button id="logoutButton" hidden>
                 Logout
             </button>
-
         </div>
-
     </header>
-
-
-    <!-- NAVIGATION BAR -->
     <nav class="nav-links">
-
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#contact">Contact</a>
-
     </nav>
-
-
     <main>
-
-        <!-- HOME SECTION -->
         <section class="container" id="home">
-
             <h1 class="title title1">SMART POLYHOUSE</h1>
-
             <h2 class="title title2">
                 Smart Agriculture System
             </h2>
-
             <p class="title title3">
                 Automate • Monitor • Grow Better
             </p>
-
             <a href="#about" class="explore-btn">
                 Explore More <span>→</span>
             </a>
-
         </section>
-
-
-        <!-- ABOUT SECTION -->
         <section class="about" id="about">
-
             <div class="about-container">
-
                 <div class="about-content">
-
                     <h1>ABOUT SMART POLYHOUSE</h1>
-
                     <h2>
                         Transforming Agriculture Through Automation
                     </h2>
-
                     <p>
                         Smart Polyhouse is an automated agricultural
                         system designed to improve greenhouse farming
                         through intelligent monitoring and control.
                     </p>
-
                     <p>
                         The system uses sensors and a Mitsubishi PLC
                         to monitor environmental conditions and
                         automatically control irrigation, temperature,
                         water levels and lighting.
                     </p>
-
                     <p>
                         Our goal is to make farming smarter, more
                         efficient and easier to manage through modern
                         industrial automation technology.
                     </p>
-
                     <a href="#services" class="about-btn">
                         Explore Features →
                     </a>
-
                 </div>
-
-
                 <div class="about-image">
-
                     <img src="image1.png"
                          alt="Smart Polyhouse Automation">
-
                 </div>
-
             </div>
-
         </section>
-
-
-        <!-- SMART FEATURES SECTION -->
         <section class="features" id="services">
-
             <h1 class="section-title">
                 OUR SMART FEATURES
             </h1>
-
             <p class="section-subtitle">
                 Advanced Automation for Smarter Agriculture
             </p>
-
-
             <div class="feature-container">
-
                 <div class="feature-card">
-
                     <div class="feature-icon">💧</div>
-
                     <h2>Smart Irrigation</h2>
-
                     <p>
                         Automatically controls the water pump
                         according to soil moisture levels.
                     </p>
-
                 </div>
-
-
                 <div class="feature-card">
-
                     <div class="feature-icon">🌡️</div>
-
                     <h2>Temperature Control</h2>
-
                     <p>
                         Controls exhaust and cooling fans according
                         to temperature conditions.
                     </p>
-
                 </div>
-
-
                 <div class="feature-card">
-
                     <div class="feature-icon">🚰</div>
-
                     <h2>Water Level Monitoring</h2>
-
                     <p>
                         Monitors tank water levels and indicates
                         high and low water levels.
                     </p>
-
                 </div>
-
-
                 <div class="feature-card">
-
                     <div class="feature-icon">💡</div>
-
                     <h2>Smart Lighting</h2>
-
                     <p>
                         Automatically switches lights ON during
                         darkness and OFF during daylight.
                     </p>
-
                 </div>
-
             </div>
-
         </section>
-
-
-        <!-- CONTACT SECTION -->
         <section class="contact" id="contact">
-
             <h1>CONTACT US</h1>
-
             <p>
                 Interested in Smart Agriculture and Automation?
             </p>
-
             <p>
                 Get in touch with us to learn more about
                 our Smart Polyhouse project.
             </p>
-
             <a href="mailto:your-email@example.com" class="contact-btn">
                 Contact Us →
             </a>
-
         </section>
-
     </main>
-
-
-    <!-- FOOTER -->
     <footer class="footer">
-
         <p>
             © 2026 Smart Polyhouse. All Rights Reserved.
         </p>
-
     </footer>
-
-
-    <!-- SUPABASE CONNECTION -->
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
     <script>
-
-        // Use the SAME project details as login.html
-
         const SUPABASE_URL = "https://howkzhbrlhfpjujdvnur.supabase.co";
         const SUPABASE_KEY = "sb_publishable_ENW1m8umG9qzyOw7mMq2mw_9ctId6zP";
-
         const supabaseClient = window.supabase.createClient(
             SUPABASE_URL,
             SUPABASE_KEY
         );
-
         const loginLink = document.getElementById("loginLink");
         const userEmail = document.getElementById("userEmail");
         const logoutButton = document.getElementById("logoutButton");
-
-
-        // Update homepage according to login status
-
         function updateAccountUI(session) {
-
             if (session) {
-
                 loginLink.hidden = true;
-
                 userEmail.hidden = false;
                 userEmail.textContent = session.user.email;
-
                 logoutButton.hidden = false;
-
             } else {
-
                 loginLink.hidden = false;
-
                 userEmail.hidden = true;
                 userEmail.textContent = "";
-
                 logoutButton.hidden = true;
-
             }
-
         }
-
-
-        // Check existing login session
-
         async function checkLoginStatus() {
-
             const { data, error } =
                 await supabaseClient.auth.getSession();
-
             if (error) {
                 console.error("Session error:", error.message);
                 return;
             }
-
             updateAccountUI(data.session);
-
         }
-
-
-        // Logout button
-
         logoutButton.addEventListener("click", async function () {
-
             logoutButton.disabled = true;
             logoutButton.textContent = "Logging out...";
-
             const { error } =
                 await supabaseClient.auth.signOut();
-
             logoutButton.disabled = false;
             logoutButton.textContent = "Logout";
-
             if (error) {
                 alert("Logout failed: " + error.message);
                 return;
             }
-
             updateAccountUI(null);
-
             alert("You have logged out successfully.");
-
         });
-
-
-        // Automatically update when authentication changes
-
         supabaseClient.auth.onAuthStateChange(
             (event, session) => {
-
                 updateAccountUI(session);
-
             }
         );
-
-
-        // Initial session check
-
         checkLoginStatus();
-
     </script>
-
 </body>
 </html>
