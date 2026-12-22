@@ -718,28 +718,6 @@ body {
         text-align: center;
     }
 }
-@media screen and (max-width: 380px) {
-    .logo img {
-        width: 40px;
-        height: 40px;
-    }
-    .logo-text span {
-        font-size: 14px;
-    }
-    .heading {
-        font-size: 8px;
-    }
-    .login-btn {
-        font-size: 10px;
-        padding: 7px 8px;
-    }
-    .nav-links {
-        gap: 7px;
-    }
-    .nav-links a {
-        font-size: 11px;
-    }
-}
 
 /* PRODUCTS SECTION */
 
@@ -829,5 +807,28 @@ body {
 
     .product-card {
         padding: 20px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+    .logo-text span {
+        font-size: 14px;
+    }
+    .heading {
+        font-size: 8px;
+    }
+    .login-btn {
+        font-size: 10px;
+        padding: 7px 8px;
+    }
+    .nav-links {
+        gap: 7px;
+    }
+    .nav-links a {
+        font-size: 11px;
     }
 }
